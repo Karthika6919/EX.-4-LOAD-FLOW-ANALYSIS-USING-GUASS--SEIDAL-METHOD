@@ -64,6 +64,7 @@ including all the complex bus voltages and all the bus angles.
 
 # CIRCUIT DIAGRAM:
 <img width="975" height="578" alt="image" src="https://github.com/user-attachments/assets/5cef0960-0f22-42ee-bc2a-738160808357" />
+<img width="618" height="422" alt="image" src="https://github.com/user-attachments/assets/c5e2f0a1-7770-4808-8e22-a393f2ba4459" />
 
 # OUTPUT: 
 S.No.	Observation	Voltage (kV) / Current (A)
@@ -77,6 +78,9 @@ S.No.	Observation	Voltage (kV) / Current (A)
 8	Bus 3 feeder current	744.8 A
 9	Bus 5 feeder current	744.8 A
 10	Bus 4 feeder current	473.1 A
+
+<img width="1241" height="387" alt="image" src="https://github.com/user-attachments/assets/648db9e4-2873-4050-992a-574922ac97de" />
+
 
 # CONCLUSION:
 The ETAP-supported learning activity provides students with an applied understanding of load-flow analysis and the Gauss–Seidel iterative concept. By connecting bus classification and voltage-update theory with a practical single-line network model, students can observe how system data influence bus voltages and power flows. The activity encourages analytical thinking, software familiarity, and interpretation of power-system operating conditions
